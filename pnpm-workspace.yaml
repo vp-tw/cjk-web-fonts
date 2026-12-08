@@ -9,6 +9,6 @@ overrides:
   vite@8.2.2: 8.2.4
   # Use glob/raw in Workbox so its matcher comes from the lockfile.
   workbox-build@7.4.1>glob: 14.0.6
-  glob@14.0.6>minimatch: 11.0.9
+  glob@14.0.6>minimatch: 11.0.10
 patchedDependencies:
   workbox-build@7.4.1: patches/workbox-build@7.4.1.patch
